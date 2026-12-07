@@ -17,3 +17,5 @@ test/stockfish-*
 test/baselines/
 tcec_games/*
 tcec_games*
+
+.claude/settings.local.json
